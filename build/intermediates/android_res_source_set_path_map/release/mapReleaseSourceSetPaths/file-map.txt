@@ -1,0 +1,8 @@
+dev.aurakai.legalpilot.LegalPilot-pngs-0 C:\Users\AuraF\New folder\LegalPilot\build\generated\res\pngs\release
+dev.aurakai.legalpilot.LegalPilot-updated_navigation_xml-1 C:\Users\AuraF\New folder\LegalPilot\build\generated\updated_navigation_xml\release
+dev.aurakai.legalpilot.LegalPilot-packageReleaseResources-2 C:\Users\AuraF\New folder\LegalPilot\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+dev.aurakai.legalpilot.LegalPilot-packageReleaseResources-3 C:\Users\AuraF\New folder\LegalPilot\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+dev.aurakai.legalpilot.LegalPilot-release-4 C:\Users\AuraF\New folder\LegalPilot\build\intermediates\merged_res\release\mergeReleaseResources
+dev.aurakai.legalpilot.LegalPilot-main-5 C:\Users\AuraF\New folder\LegalPilot\src\main\res
+dev.aurakai.legalpilot.LegalPilot-release-6 C:\Users\AuraF\New folder\LegalPilot\src\release\res
+gradleHome-0 C:\Users\AuraF\.gradle
