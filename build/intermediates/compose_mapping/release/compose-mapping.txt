@@ -2169,5 +2169,11 @@ ComposeStackTrace -> $$compose:
     1:1:void androidx.lifecycle.compose.LifecycleEffectKt.LifecycleResumeEffect(java.lang.Object[],androidx.lifecycle.LifecycleOwner,kotlin.jvm.functions.Function1,androidx.compose.runtime.Composer,int,int):630:630 -> m$-781756895
     1:1:void androidx.lifecycle.compose.LifecycleEffectKt.LifecycleResumeEffect(androidx.lifecycle.LifecycleOwner,kotlin.jvm.functions.Function1,androidx.compose.runtime.Composer,int,int):657:657 -> m$-747476210
     1:1:void androidx.lifecycle.compose.LifecycleEffectKt.LifecycleResumeEffectImpl(androidx.lifecycle.LifecycleOwner,androidx.lifecycle.compose.LifecycleResumePauseEffectScope,kotlin.jvm.functions.Function1,androidx.compose.runtime.Composer,int):664:664 -> m$912823238
-    1:1:kotlin.Unit dev.aurakai.legalpilot.ComposableSingletons$MainActivityKt.lambda__1345831545$lambda$0(androidx.compose.runtime.Composer,int):18:18 -> m$-1345831545
-    1:1:kotlin.Unit dev.aurakai.legalpilot.ComposableSingletons$MainActivityKt.lambda_2030447532$lambda$0(androidx.compose.runtime.Composer,int):17:17 -> m$2030447532
+    1:1:kotlin.Unit dev.aurakai.legalpilot.ComposableSingletons$MainActivityKt.lambda_17972608$lambda$0(androidx.compose.runtime.Composer,int):31:31 -> m$17972608
+    1:1:kotlin.Unit dev.aurakai.legalpilot.ComposableSingletons$MainActivityKt.lambda_2030447532$lambda$0(androidx.compose.runtime.Composer,int):30:30 -> m$2030447532
+    1:1:kotlin.Unit dev.aurakai.legalpilot.ComposableSingletons$MainActivityKt.lambda_992725232$lambda$0(androidx.compose.runtime.Composer,int):72:72 -> m$992725232
+    1:1:kotlin.Unit dev.aurakai.legalpilot.ComposableSingletons$MainActivityKt.lambda__1381056551$lambda$0(androidx.compose.foundation.layout.RowScope,androidx.compose.runtime.Composer,int):89:89 -> m$-1381056551
+    1:1:void dev.aurakai.legalpilot.MainActivityKt.LegalPilotScreen(androidx.compose.runtime.Composer,int):38:38 -> m$-1042575803
+    1:1:void dev.aurakai.legalpilot.MainActivityKt.LegalPilotScreen(androidx.compose.runtime.Composer,int):95:95 -> m$1507578879
+    1:1:void dev.aurakai.legalpilot.MainActivityKt.LegalPilotScreen(androidx.compose.runtime.Composer,int):95:95 -> m$1507578880
+    1:1:void dev.aurakai.legalpilot.ui.components.LegalPilotHUDKt.LegalPilotHUD(androidx.compose.ui.Modifier,androidx.compose.runtime.Composer,int,int):32:32 -> m$602666001

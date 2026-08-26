@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:2:1-17:12
-INJECTED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:2:1-17:12
-INJECTED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:2:1-17:12
-INJECTED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:2:1-17:12
+ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:2:1-21:12
+INJECTED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:2:1-21:12
+INJECTED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:2:1-21:12
+INJECTED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:2:1-21:12
 MERGED from [androidx.compose.material3:material3-android:1.4.0] C:\Users\AuraF\.gradle\caches\9.7.0\transforms\92969c86a618a5d5e092e0a4a471f864\transformed\material3\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] C:\Users\AuraF\.gradle\caches\9.7.0\transforms\490ae9274622835e980132d02459aec2\transformed\navigationevent\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] C:\Users\AuraF\.gradle\caches\9.7.0\transforms\3abedfe86ccf56670cb7183df9256165\transformed\navigationevent-compose\AndroidManifest.xml:2:1-7:12
@@ -72,9 +72,23 @@ MERGED from [androidx.print:print:1.0.0] C:\Users\AuraF\.gradle\caches\9.7.0\tra
 		INJECTED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml
 	xmlns:android
 		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:3:5-67
+	android:name
+		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:3:22-64
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:4:5-65
+	android:name
+		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:4:22-62
+uses-feature#android.hardware.camera
+ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:5:5-85
+	android:required
+		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:5:58-82
+	android:name
+		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:5:19-57
 application
-ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:3:5-16:19
-INJECTED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:3:5-16:19
+ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:7:5-20:19
+INJECTED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:7:5-20:19
 MERGED from [androidx.window:window:1.5.0] C:\Users\AuraF\.gradle\caches\9.7.0\transforms\1836e2f410687fecf51f7deece761d2a\transformed\window-1.5.0\AndroidManifest.xml:22:5-29:19
 MERGED from [androidx.window:window:1.5.0] C:\Users\AuraF\.gradle\caches\9.7.0\transforms\1836e2f410687fecf51f7deece761d2a\transformed\window-1.5.0\AndroidManifest.xml:22:5-29:19
 MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\AuraF\.gradle\caches\9.7.0\transforms\ea6a71dce6fecf5ec7a04c08e4669ab2\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
@@ -96,29 +110,29 @@ MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Au
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.19.0] C:\Users\AuraF\.gradle\caches\9.7.0\transforms\b6cdb4b91fde14d7e632f0f539cb2bff\transformed\core-1.19.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:6:9-35
+		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:10:9-35
 	android:label
-		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:5:9-36
+		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:9:9-36
 	android:allowBackup
-		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:4:9-35
+		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:8:9-35
 activity#dev.aurakai.legalpilot.MainActivity
-ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:7:9-15:20
+ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:11:9-19:20
 	android:exported
-		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:9:13-36
+		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:13:13-36
 	android:theme
-		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:10:13-75
+		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:14:13-75
 	android:name
-		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:8:13-41
+		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:12:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:11:13-14:29
+ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:15:13-18:29
 action#android.intent.action.MAIN
-ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:12:17-69
+ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:16:17-69
 	android:name
-		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:12:25-66
+		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:16:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:13:17-77
+ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:17:17-77
 	android:name
-		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:13:27-74
+		ADDED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml:17:27-74
 uses-sdk
 INJECTED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\AuraF\New folder\LegalPilot\src\main\AndroidManifest.xml
